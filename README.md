@@ -1,9 +1,11 @@
 # Mahmood Ahmad
 
 *Tahir Heart Institute* · *Royal Free Hospital, London*
-> Evidence-synthesis tools, courses, and methods atlases — built with and for clinicians and students in the Global South.
+> Ahmad Meta-analysis System (AMS): PSX for paper-based search, screening and extraction; Ahmad Meta for statistical analysis. Evidence-synthesis tools, courses, and methods atlases — built with and for clinicians and students in the Global South.
 
 Cardiology specialist at the Royal Free Hospital, London, with a research home at the Tahir Heart Institute. I build evidence-synthesis tools, run a weekly micro-paper course at Makerere, and lead methods atlases on prediction-interval calibration, reproduction floors, and African representation in Cochrane reviews.
+
+**[AMS · PSX review playbook](https://mahmood726-cyber.github.io/psx-review-playbook/)**
 
 **Full portfolio with live demos:** [mahmood726-cyber.github.io](https://mahmood726-cyber.github.io/)
 
